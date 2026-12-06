@@ -584,33 +584,117 @@ body {
   pointer-events: none;
 }
 
-/* Базовая защита от вылезания элементов за экран */
-* {
-  box-sizing: border-box;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-/* Адаптация под телефоны */
+/* =========================================================
+   ПОЛНАЯ АДАПТАЦИЯ ПОД ТЕЛЕФОНЫ (Экраны до 768px)
+   ========================================================= */
 @media (max-width: 768px) {
-  body {
-    padding: 0 15px;
-    overflow-x: hidden;
+  /* 1. Шапка: перестраиваем в 2 аккуратных ряда, убираем жесткую высоту */
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+    padding: 10px 15px;
+    gap: 8px;
   }
 
-  h1 {
-    font-size: 1.8rem;
-    word-wrap: break-word;
+  .logo {
+    order: 1;
   }
 
-  /* Делаем таблицы прокручиваемыми, чтобы не ломали экран */
-  table {
+  .header-logo-img {
+    height: 36px;
+  }
+
+  .lang-switch {
+    order: 2;
+    font-size: 14px;
+    gap: 4px;
+  }
+
+  /* Вкладки Über uns и Handout переносим на вторую строку по центру */
+  .nav-tabs-group {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    border-top: 1px solid rgba(140, 29, 36, 0.1);
+    padding-top: 6px;
+    gap: 12px;
+  }
+
+  .nav-tab {
+    font-size: 15px;
+    padding: 6px 12px;
+  }
+
+  /* 2. Главный баннер: убираем наезд на текст */
+  .banner-wrapper {
+    margin-bottom: 10px;
+    padding: 0 10px;
+  }
+
+  /* 3. Заголовки и отступы на главной */
+  .page-section,
+  #page-about,
+  #page-handout {
+    padding: 15px 15px 50px;
+  }
+
+  .main-heading {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .custom-text-box {
+    padding: 12px 14px;
+    font-size: 14.5px;
+  }
+
+  .cta-button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .germany-map {
+    max-width: 260px;
+  }
+
+  /* 4. Карточки в разделе Über uns */
+  .about-section-title {
+    font-size: 20px;
+  }
+
+  .policy-card {
+    padding: 16px;
+  }
+
+  .policy-card h3 {
+    font-size: 17px;
+  }
+
+  /* 5. Вкладка Handout: делаем лист и таблицы удобными для пальца */
+  .handout-sheet {
+    padding: 16px !important;
+  }
+
+  .handout-sheet table {
     display: block;
     width: 100%;
     overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* 6. Дисклеймер внизу: делаем компактнее, чтобы не закрывал пол-экрана */
+  .disclaimer-content {
+    padding: 10px 35px 10px 12px;
+    font-size: 11.5px;
+    line-height: 1.3;
+    max-height: 28vh;
+    overflow-y: auto;
+  }
+
+  body {
+    padding-bottom: 110px;
   }
 }
-
