@@ -583,3 +583,34 @@ body {
   margin-bottom: -6%;
   pointer-events: none;
 }
+
+/* Базовая защита от вылезания элементов за экран */
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Адаптация под телефоны */
+@media (max-width: 768px) {
+  body {
+    padding: 0 15px;
+    overflow-x: hidden;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+    word-wrap: break-word;
+  }
+
+  /* Делаем таблицы прокручиваемыми, чтобы не ломали экран */
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+}
+
