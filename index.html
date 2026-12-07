@@ -7,10 +7,9 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <!-- ВЕРХНЯЯ ПАНЕЛЬ (ШАПКА) -->
+  ############################################################### Head
   <header>
-    <!-- Твой значок слева: при нажатии возвращает на главную -->
+  ############################################################### logo left "return to main"
     <div class="logo" onclick="showPage('home')">
       <img src="logo.left.jpg" alt="PDG" class="header-logo-img">
     </div>
@@ -21,7 +20,7 @@
 </div>
 
 
-    <!-- Выбор языка справа -->
+  ############################################################## language choose
     <div class="lang-switch">
       <button id="btn-de" class="lang-btn active" onclick="setLang('de')">DE</button>
       <span class="lang-divider">|</span>
@@ -29,16 +28,16 @@
     </div>
   </header>
 
-  <!-- ГЛАВНЫЙ БАННЕР ПО ЦЕНТРУ -->
+  ############################################################## Main banner middle
   <div class="banner-wrapper">
     <img src="logo.mainmiddle.PNG" alt="PDG — Partei der Gerechtigkeit" class="hero-banner-img">
   </div>
 
-  <!-- ВКЛАДКА 1: ГЛАВНАЯ СТРАНИЦА -->
+  ############################################################## page 1 "main menu"
   <main id="page-home" class="page-section active">
     <div class="home-grid">
       
-      <!-- Левая колонка с текстом -->
+  ############################################################## title
       <div class="home-content">
         <div class="welcome-header">
           <span class="welcome-label" data-i18n="welcome">WILLKOMMEN BEI DER PDG</span>
@@ -55,7 +54,7 @@
           </p>
         </div>
 
-        <!-- Список приоритетов -->
+  ############################################################### features list
         <div class="features-list">
           <div class="feature-item">
             <div class="feature-icon">
@@ -93,7 +92,7 @@
         </button>
       </div>
 
-      <!-- Правая колонка с твоей картой -->
+  ############################################################### map
       <div class="map-container">
         <img src="Map.PNG" alt="Karte von Deutschland" class="germany-map">
       </div>
@@ -101,10 +100,10 @@
     </div>
   </main>
 
-  <!-- ВКЛАДКА 2: ÜBER UNS -->
+  ############################################################### page 2 "about us"
 <div id="page-about" class="page-section">
   
-  <!-- БЛОК: ВНЕШНЯЯ ПОЛИТИКА -->
+  ############################################################### blok "außen politik"
   <div class="about-section-group">
     <h2 class="about-section-title" data-i18n="foreign_title">Außenpolitik:</h2>
 
@@ -141,7 +140,7 @@
     </div>
   </div>
 
-  <!-- БЛОК: ВНУТРЕННЯЯ ПОЛИТИКА -->
+  ################################################################# blok "innere Politik"
   <div class="about-section-group">
     <h2 class="about-section-title" data-i18n="domestic_title">Innenpolitik:</h2>
 
@@ -199,7 +198,7 @@
     </div>
   </section>
   
-  <!-- СТРАНИЦА 3: HANDOUT -->
+  ############################################################# page 3 "handout"
 <div id="page-handout" class="page-section">
   <div class="handout-sheet" id="printable-handout">
     
@@ -282,7 +281,7 @@
 </body>
 </html>
 
-<!-- Красный дисклеймер внизу сайта -->
+################################################################## disclaimer
 <footer id="disclaimer-banner" class="disclaimer-bar">
   <div class="disclaimer-content">
     <p class="lang-de">
