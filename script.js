@@ -21,12 +21,12 @@ const translations = {
     foreign_title: "Außenpolitik:",
     domestic_title: "Innenpolitik:",
 
-    // Общие заголовки пунктов
+    // titels
     lbl_problem: "Problem:",
     lbl_solution: "Unsere Lösung:",
     lbl_finance: "Finanzierung:",
 
-    // Внешняя политика (DE)
+    // Außenpolitik (DE)
     fp1_title: "1. EU-Austritt und nationale Unabhängigkeit",
     fp1_prob: "Hohe Beiträge zum EU-Haushalt und strenge gemeinsame Regeln schränken die eigene Wirtschaft ein.",
     fp1_sol: "Ein Volksentscheid über den Austritt aus der EU (innerhalb von 100 Tagen), um eine eigene Handels- und Wirtschaftspolitik zu führen – bei gleichzeitiger Beibehaltung fairer Handelsabkommen.",
@@ -37,7 +37,7 @@ const translations = {
     fp2_sol: "Wir investieren gezielt 5 % des Bruttoinlandsprodukts (BIP) in den Aufbau einer hochmodernen, technologisch führenden eigenen Armee. Damit garantieren wir langfristigen Frieden, stärken die heimische Forschung und schaffen direkte Karrierewege für Absolventen unserer polytechnischen Schulen (Fachrichtung „Armee und Technik“).",
     fp2_fin: "Durch die eingesparten EU-Beiträge und gerechte Steuern für umweltschädliche Großkonzerne – ohne Kürzungen bei Bildung, Gesundheit und Sozialem.",
 
-    // Внутренняя политика (DE)
+    // Innerepolitik (DE)
     dp1_title: "1. Polytechnische Schulen: Praxis statt nur Theorie",
     dp1_prob: "Schüler verlassen die Schule oft ohne praktische Fähigkeiten oder klare Berufsorientierung.",
     dp1_sol: "Einführung polytechnischer Schulen ab der 8./9. Klasse. Neben Pflichtfächern (Mathe, Deutsch, Englisch) wählen Schüler eine Fachrichtung: IT, Medizin, Technik, Wirtschaft, Umwelt oder Armee.",
@@ -75,12 +75,12 @@ const translations = {
     foreign_title: "Внешняя политика:",
     domestic_title: "Внутренняя политика:",
 
-    // Общие заголовки пунктов
+    // titels
     lbl_problem: "Проблема:",
     lbl_solution: "Наше решение:",
     lbl_finance: "Финансирование:",
 
-    // Внешняя политика (RU)
+    // Außenpolitik (RU)
     fp1_title: "1. Выход из ЕС и национальная независимость",
     fp1_prob: "Высокие взносы в бюджет ЕС и строгие общие правила ограничивают собственную экономику.",
     fp1_sol: "Проведение референдума о выходе из ЕС (в течение 100 дней) для ведения самостоятельной торговой и экономической политики — при одновременном сохранении честных торговых соглашений.",
@@ -91,7 +91,7 @@ const translations = {
     fp2_sol: "Мы целенаправленно инвестируем 5 % валового внутреннего продукта (ВВП) в создание ультрасовременной, технологически передовой собственной армии. Этим мы гарантируем долгосрочный мир, укрепляем отечественную науку и открываем прямые карьерные пути для выпускников наших политехнических школ (направление «Армия и техника»).",
     fp2_fin: "За счёт сэкономленных взносов в ЕС и справедливых налогов для крупных корпораций, загрязняющих окружающую среду — без сокращения расходов на образование, медицину и социальную сферу.",
 
-    // Внутренняя политика (RU)
+    // Innerepolitik (RU)
     dp1_title: "1. Политехнические школы: практика вместо голой теории",
     dp1_prob: "Школьники часто выпускаются без практических навыков и чёткой профориентации.",
     dp1_sol: "Введение политехнических школ с 8–9 класса. Помимо обязательных предметов (математика, немецкий, английский), ученики выбирают профиль: IT, медицина, техника, экономика, экология или армия.",
