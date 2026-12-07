@@ -20,7 +20,7 @@ body {
   padding-bottom: 80px;
 }
 
-/* ШАПКА САЙТА */
+# head
 header {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
@@ -96,7 +96,7 @@ header {
   width: 85%;
 }
 
-/* Переключатель языков справа */
+# language switch-button
 .lang-switch {
   justify-self: end;
   display: flex;
@@ -126,7 +126,7 @@ header {
   font-weight: 800;
 }
 
-/* ГЛАВНЫЙ БАННЕР */
+# main banner
 .banner-wrapper {
   width: 100%;
   max-width: 1120px;
@@ -142,7 +142,7 @@ header {
   mix-blend-mode: multiply;
 }
 
-/* ОСНОВНЫЕ СТРАНИЦЫ */
+# main pages
 .page-section {
   max-width: 1050px;
   margin: 0 auto;
@@ -160,7 +160,7 @@ header {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* СЕТКА ГЛАВНОЙ СТРАНИЦЫ */
+# main page
 .home-grid {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
@@ -265,7 +265,7 @@ header {
   box-shadow: 0 6px 18px rgba(140, 29, 36, 0.45);
 }
 
-/* КАРТА ГЕРМАНИИ */
+# map
 .map-container {
   display: flex;
   justify-content: center;
@@ -287,7 +287,7 @@ header {
   transform: scale(1.02);
 }
 
-/* ВКЛАДКА ÜBER UNS */
+# page "about us"
 #page-about {
   max-width: 860px;
   margin: 0 auto;
@@ -365,7 +365,7 @@ header {
   margin-top: 12px;
   display: block;
 }
-/* ВКЛАДКА HANDOUT */
+# page "handout"
 #page-handout {
   max-width: 960px;
   margin: 0 auto;
@@ -462,7 +462,7 @@ header {
   background-color: #fdf6f6;
 }
 
-/* ДИСКЛЕЙМЕР */
+# disclaimer
 .disclaimer-bar {
   position: fixed;
   bottom: 0;
@@ -509,7 +509,7 @@ header {
   opacity: 1;
 }
 
-/* РЕЖИМ ПЕЧАТИ / PDF НА 1 ЛИСТ А4 */
+# print/save
 @media print {
   body {
     background: #ffffff !important;
@@ -537,9 +537,7 @@ header {
   }
 }
 
-/* =========================================================
-   ПОЛНАЯ АДАПТАЦИЯ ПОД ТЕЛЕФОНЫ (Экраны до 768px)
-   ========================================================= */
+# fix for phone
 @media (max-width: 768px) {
   header {
     display: flex;
@@ -638,7 +636,6 @@ header {
     width: 100%;
   }
 
-  /* Таблица не сжимается в кашу, а плавно листается пальцем вбок */
   .handout-table {
     display: block;
     width: 100%;
@@ -651,7 +648,6 @@ header {
     min-width: 150px;
   }
 
-  /* Дисклеймер компактный и не закрывает экран */
   .disclaimer-content {
     padding: 8px 34px 8px 12px;
     font-size: 11px;
