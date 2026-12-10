@@ -13,7 +13,7 @@
 }
 
 body {
-  background: linear-gradient(180deg, #ffffff 0%, #fbe9e9 22%, #f4baba 65%, #ee9696 100%);
+  background: Map.PNG
   color: var(--text-dark);
   min-height: 100vh;
   overflow-x: hidden;
