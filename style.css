@@ -967,27 +967,3 @@ header {
     height: auto;
   }
 }
-@media (min-width: 769px) {
-  #page-home {
-    max-width: 1200px;
-  }
-
-  .home-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;
-  }
-
-  .map-container {
-    width: 100%;
-    min-width: 0;
-  }
-
-  .germany-map {
-    display: block;
-    width: 100%;
-    max-width: 540px;
-    max-height: 680px;
-    height: auto;
-    object-fit: contain;
-  }
-}
